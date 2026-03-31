@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seawater Pool Flushing | Tein Danagogo</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+  <nav>
+    <div class="logo">T.DANAGOGO</div>
+    <ul>
+      <li><a href="../index.html#projects">← Projects</a></li>
+      <li><a href="../index.html">Home</a></li>
+    </ul>
+  </nav>
+
+  <div class="project-hero">
+    <div class="project-hero-content">
+      <a href="../index.html#projects" class="back-btn">← Back to Projects</a>
+      <p class="meta">MSc · Imperial College London · November 2025</p>
+      <h1>Passive Seawater Pool Flushing System</h1>
+      <p style="color:#888; margin-top:0.5rem;">Hydraulic modelling &amp; numerical simulation of a passive tidal flushing system</p>
+    </div>
+  </div>
+
+  <div class="project-body">
+
+    <div class="info-grid">
+      <div class="info-box">
+        <div class="label">MODULE</div>
+        <div class="value">CIVE70074</div>
+      </div>
+      <div class="info-box">
+        <div class="label">TYPE</div>
+        <div class="value">Individual</div>
+      </div>
+      <div class="info-box">
+        <div class="label">TOOLS</div>
+        <div class="value">Python · SciPy</div>
+      </div>
+      <div class="info-box">
+        <div class="label">RESULT</div>
+        <div class="value">d = 0.26 m</div>
+      </div>
+    </div>
+
+    <h2>Overview</h2>
+    <p>
+      As a consulting engineer for Kernot County Council, this project reviewed a proposed
+      passive flushing system by NotQuiteSure Solutions Ltd. The system aimed to replace a
+      mechanical pump (250 m³/hr) with a submerged pipe leveraging natural harbour wave
+      pressure oscillations.
+    </p>
+
+    <h2>Methodology</h2>
+    <p>
+      A force balance across the pipe was used to derive a second-order ODE governing pool
+      surface displacement, incorporating hydrostatic forcing, gravitational restoring effects,
+      and nonlinear frictional damping. The ODE was solved numerically using SciPy's solve_ivp.
+    </p>
+    <p>
+      The system was non-dimensionalised using pipe length L and a characteristic time scale,
+      revealing three governing dimensionless groups: damping ratio ζ, relative forcing
+      amplitude a/L, and frequency ratio ωf·T.
+    </p>
+
+    <h2>Key Findings</h2>
+    <ul>
+      <li>Proposed 0.1 m pipe: only 24.4 m³/hr — far below the 250 m³/hr benchmark</li>
+      <li>Maximum discharge occurs near resonance (ωf ≈ ωn) with low damping</li>
+      <li>Recommended pipe diameter: <strong>0.26 m</strong> → 253.8 m³/hr discharge</li>
+      <li>Wave height in pool ≈ 0.032 m, period ≈ 120s — safe for recreational use</li>
+      <li>Safety concerns: suction risk, marine debris ingress, structural wall integrity</li>
+    </ul>
+
+    <h2>Recommendation</h2>
+    <p>
+      Increase pipe diameter to 0.26 m and/or explore a hybrid passive-mechanical system.
+      Install mesh/shutters at pipe ends for safety. A supplementary pump would improve
+      reliability under variable harbour conditions.
+    </p>
+
+    <h2>Tools &amp; Methods</h2>
+    <ul>
+      <li>Python (NumPy, SciPy, Matplotlib) for ODE solving and parametric sweeps</li>
+      <li>Buckingham Pi dimensional analysis (7 Pi groups identified)</li>
+      <li>Parametric discharge vs. pipe diameter and damping ratio plots</li>
+      <li>Peak detection and zero-crossing methods for amplitude/period estimation</li>
+    </ul>
+
+    <div class="project-tags" style="margin-top:2rem;">
+      <span class="tag">Python</span>
+      <span class="tag">ODE Modelling</span>
+      <span class="tag">Hydraulics</span>
+      <span class="tag">Dimensional Analysis</span>
+      <span class="tag">Numerical Methods</span>
+      <span class="tag">Consulting</span>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Tein Theodore Tam Danagogo</p>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

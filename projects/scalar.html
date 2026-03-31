@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scalar Transport | Tein Danagogo</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+  <nav>
+    <div class="logo">T.DANAGOGO</div>
+    <ul>
+      <li><a href="../index.html#projects">← Projects</a></li>
+      <li><a href="../index.html">Home</a></li>
+    </ul>
+  </nav>
+
+  <div class="project-hero">
+    <div class="project-hero-content">
+      <a href="../index.html#projects" class="back-btn">← Back to Projects</a>
+      <p class="meta">MSc · Imperial College London · February 2026</p>
+      <h1>Scalar Transport — Computational Analysis</h1>
+      <p style="color:#888; margin-top:0.5rem;">Advection-diffusion modelling in channel flows and Taylor-Green vortices</p>
+    </div>
+  </div>
+
+  <div class="project-body">
+
+    <div class="info-grid">
+      <div class="info-box">
+        <div class="label">MODULE</div>
+        <div class="value">Comp. Analysis</div>
+      </div>
+      <div class="info-box">
+        <div class="label">TYPE</div>
+        <div class="value">Individual</div>
+      </div>
+      <div class="info-box">
+        <div class="label">TOOLS</div>
+        <div class="value">Python · SciPy</div>
+      </div>
+      <div class="info-box">
+        <div class="label">Pe RANGE</div>
+        <div class="value">240 – 840</div>
+      </div>
+    </div>
+
+    <h2>Overview</h2>
+    <p>
+      This coursework applies numerical methods for solving PDEs to advection-diffusion
+      dynamics in two distinct environments: planar channel flow (laminar and turbulent)
+      and a 2D Taylor-Green vortex field.
+    </p>
+
+    <h2>Part A — Channel Flow</h2>
+    <p>
+      The steady advection-diffusion equation was solved by treating the streamwise
+      coordinate as a marching direction, transforming the PDE into a sequence of 1D
+      boundary-value problems advanced using implicit Euler integration.
+    </p>
+    <ul>
+      <li>Laminar case: Pe = 1227 — strongly advection-dominated, slow diffusion</li>
+      <li>Turbulent case: Pe = 228 — eddy diffusivity greatly enhances vertical mixing</li>
+      <li>Mass matrix approach used to impose boundary conditions without breaking operator structure</li>
+      <li>Contour plots confirm turbulence reaches uniform profile within short streamwise distance</li>
+    </ul>
+
+    <h2>Part B — Taylor-Green Vortex</h2>
+    <p>
+      A 2D advection-diffusion equation driven by a Taylor-Green vortex was solved on a
+      periodic domain using sparse finite-difference operators, staggered grids, and
+      explicit Euler time stepping.
+    </p>
+    <ul>
+      <li>Sparse shift operators used for efficient periodic boundary conditions</li>
+      <li>Staggered grid for velocity interpolation to cell centres</li>
+      <li>Symmetry check confirmed numerical accuracy</li>
+      <li>Mixing time scales almost linearly with Pe: T ≈ 0.003·Pe + 1.983</li>
+      <li>Stability verified via eigenvalue analysis: |1 + λΔt| &lt; 1 confirmed for Pe = 840</li>
+    </ul>
+
+    <h2>Key Results</h2>
+    <ul>
+      <li>Turbulence reduces effective Peclet number by ~5× vs laminar flow</li>
+      <li>Mixing time ∝ Pe^0.43 (log-log fit) — sub-linear due to chaotic advection</li>
+      <li>Stability scaling: Δx ∝ 1/Pe, Δt ∝ 1/Pe² for explicit Euler</li>
+    </ul>
+
+    <div class="project-tags" style="margin-top:2rem;">
+      <span class="tag">Python</span>
+      <span class="tag">CFD</span>
+      <span class="tag">Finite Differences</span>
+      <span class="tag">Sparse Matrices</span>
+      <span class="tag">Advection-Diffusion</span>
+      <span class="tag">Taylor-Green Vortex</span>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Tein Theodore Tam Danagogo</p>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
